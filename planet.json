@@ -38,7 +38,7 @@
     "sun": "#FFE6A0", "sunFrom": 320, "sunHeight": 34,
     "lightAbove": "#74705C", "lightBelow": "#3A3834",
     "fog": "#8E8460", "fogAmount": 1.3,
-    "ground": "#FFFFFF", "path": "#E8E0D0", "rock": "#6E6A66",
+    "ground": "#FFFFFF", "path": "#E8E0D0", "rock": "#A49C92",
     "plants": 0
   },
 
