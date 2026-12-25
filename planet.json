@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "name": "Cinder",
+  "about": "Black ash under a sulphur sky.",
+  "color": "#B8A04A",
+  "seed": 21,
+
+  "mission": { "name": "Cinder Pass", "about": "Reactor defence, three waves", "difficulty": 2 },
+
+  "map": {
+    "west": [
+      { "x": -52, "z": 26 }, { "x": -46, "z": 44 }, { "x": -30, "z": 54 }, { "x": -14, "z": 48 },
+      { "x": -11, "z": 33 }, { "x": -25, "z": 24 }, { "x": -22, "z": 9 }, { "x": -7, "z": 10 }
+    ],
+    "east": [
+      { "x": 14, "z": 74 }, { "x": 20, "z": 60 }, { "x": 40, "z": 56 }, { "x": 46, "z": 41 }, { "x": 34, "z": 31 },
+      { "x": 17, "z": 38 }, { "x": 12, "z": 24 }, { "x": 26, "z": 16 }, { "x": 17, "z": 5 }
+    ],
+    "air": { "x": -42, "z": 98 },
+    "posts": [
+      { "x": -31, "z": 39, "height": 5, "facing": -20 },
+      { "x": 31, "z": 45, "height": 5, "facing": 10 },
+      { "x": 0, "z": 30, "height": 3, "facing": 0 }
+    ],
+    "pads": [
+      { "x": -35, "z": 47 }, { "x": -19, "z": 57 }, { "x": -16, "z": 41 }, { "x": -12, "z": 26 }, { "x": -31, "z": 19 },
+      { "x": -18, "z": 14 }, { "x": 20, "z": 54 }, { "x": 45, "z": 58 }, { "x": 41, "z": 41 }, { "x": 29, "z": 27 },
+      { "x": 11, "z": 39 }, { "x": 17, "z": 26 }, { "x": 19, "z": 13 }, { "x": 0, "z": 18 }
+    ],
+    "hills": 1.2, "hillsX": 340, "hillsZ": 150,
+    "ridge": [
+      { "x": -52, "z": 82, "height": 20 }, { "x": -24, "z": 74, "height": 13 }, { "x": -2, "z": 66, "height": 12 }, { "x": 2, "z": 50, "height": 7 }
+    ]
+  },
+
+  "look": {
+    "skyTop": "#5C5A3C", "skyHorizon": "#D8C478", "skyGlow": "#F4E08C", "clouds": "#8C8468",
+    "sun": "#FFE6A0", "sunFrom": 320, "sunHeight": 34,
+    "lightAbove": "#74705C", "lightBelow": "#3A3834",
+    "fog": "#8E8460", "fogAmount": 1.3,
+    "ground": "#FFFFFF", "path": "#E8E0D0", "rock": "#6E6A66",
+    "plants": 0
+  },
+
+  "waves": [
+    { "wave": 1, "lane": "west", "enemy": "Drone", "count": 9, "start": 0, "every": 1.7 },
+    { "wave": 1, "lane": "east", "enemy": "Stinger", "count": 5, "start": 9, "every": 1.6 },
+    { "wave": 1, "lane": "east", "enemy": "Phantom", "count": 2, "start": 14, "every": 5 },
+
+    { "wave": 2, "lane": "east", "enemy": "Drone", "count": 12, "start": 0, "every": 1.4 },
+    { "wave": 2, "lane": "west", "enemy": "Burrower", "count": 2, "start": 6, "every": 6 },
+    { "wave": 2, "lane": "west", "enemy": "Stinger", "count": 8, "start": 14, "every": 1 },
+    { "wave": 2, "lane": "air", "enemy": "Torpedo", "count": 2, "start": 18, "every": 3 },
+
+    { "wave": 3, "lane": "west", "enemy": "Drone", "count": 12, "start": 0, "every": 1.2 },
+    { "wave": 3, "lane": "east", "enemy": "Crusher", "count": 2, "start": 4, "every": 8 },
+    { "wave": 3, "lane": "west", "enemy": "Crusher", "count": 1, "start": 14, "every": 1 },
+    { "wave": 3, "lane": "east", "enemy": "Stinger", "count": 10, "start": 12, "every": 0.9 },
+    { "wave": 3, "lane": "west", "enemy": "Phantom", "count": 4, "start": 10, "every": 4 },
+    { "wave": 3, "lane": "air", "enemy": "Torpedo", "count": 3, "start": 22, "every": 2.5 }
+  ],
+
+  "pictures": { "preview": "preview.jpg", "ground": "ground.jpg", "path": "path.jpg" }
+}
