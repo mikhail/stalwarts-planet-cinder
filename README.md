@@ -18,6 +18,7 @@ A planet is a public GitHub repo with these files at the top. It holds data and 
 | `planet.json` | everything about the planet, at most 64 KB |
 | a preview picture | shown on the mission card |
 | a ground and a path picture | square and seamless, repeated every 7 metres or so |
+| a globe picture | the planet seen from space |
 
 Pictures are JPEG or PNG, at most 3 MB and 2048 pixels a side. You name them in `planet.json`, and you may leave any of them out.
 Copy this repo's `planet.json` and change it. When something is wrong, the game says what.
@@ -25,7 +26,12 @@ Copy this repo's `planet.json` and change it. When something is wrong, the game 
 ### The planet
 
 - `format`: always `1`.
-- `name` (up to 16 letters), `about` (up to 80), `color` and `seed`: the globe seen from space.
+- `name` (up to 16 letters), `about` (up to 80).
+- The globe seen from space, one of two ways:
+  - your own picture, named as `globe` under `pictures`: a flat map of the whole planet, exactly twice as wide as it is high
+    (2048 x 1024 is the largest). Its left and right edges meet, so make them match. The top and bottom rows shrink to the poles.
+  - no picture: the game paints one from `color` and `seed` (0 to 9999, which sets the shapes of the land and clouds).
+  - `color` also tints the air around the planet either way.
 - `mission`: `name` (up to 20 letters), `about` (up to 60), `difficulty` 1 to 5 (only shown, it changes nothing).
 
 ### `map`

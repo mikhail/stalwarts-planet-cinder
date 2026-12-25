@@ -60,5 +60,5 @@
     { "wave": 3, "lane": "air", "enemy": "Torpedo", "count": 3, "start": 22, "every": 2.5 }
   ],
 
-  "pictures": { "preview": "preview.jpg", "ground": "ground.jpg", "path": "path.jpg" }
+  "pictures": { "preview": "preview.jpg", "ground": "ground.jpg", "path": "path.jpg", "globe": "globe.jpg" }
 }
